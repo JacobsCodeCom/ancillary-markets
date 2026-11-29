@@ -495,5 +495,7 @@
 | 2026-11-28 11:01 | spot | Echo v0.1 | 12:00 day-ahead | `f2073a8c61e3a6617273718dc41c9be78d906b5e10a55c51cfde9236e7b33bcb` | Nov 28 10:01:44 2026 GMT | released after 2026-11-30 |
 | 2026-11-28 11:01 | spot | Compass v0.10 | 12:00 day-ahead | `d4773c8cda3729c71710ee04300608b53c4641db5aa47c5d9e6147d68d673e9b` | Nov 28 10:01:33 2026 GMT | released after 2026-11-30 |
 | 2026-11-29 00:00 | a1 | Compass v0.10 | 00:30 FCR auction 1, 07:30 mFRR capacity | `f263e784da41c92a8a75a0f0fff7c87f340a6ab16fb069ef5b96c237936d192b` | Nov 28 23:00:59 2026 GMT | released after 2026-12-01 |
+| 2026-11-29 17:00 | a2 | Compass v0.10 | 18:00 FCR auction 2 | `138dc7b9acba528065e3f9d558ac43b37c9e34573a9d1f0e8f7b69503db7ffd3` | Nov 29 16:01:05 2026 GMT | released after 2026-12-01 |
+| 2026-11-29 17:05 | battery | Battery brief v0.3 |  | `c0b6a9d6d2752c871f08ed300b7573bfd52e99483fa3fdc61e7171a83da44129` | Nov 29 16:06:54 2026 GMT | released |
 | 2026-11-29 11:01 | spot | Echo v0.1 | 12:00 day-ahead | `c078a0c7fe96fe37921525160425720446fff8c52fda01256c5ef1858e4d735c` | Nov 29 10:01:20 2026 GMT | released after 2026-12-01 |
 | 2026-11-29 11:01 | spot | Compass v0.10 | 12:00 day-ahead | `0a38db2612be975a443feccb69e8294c7ed7bc371d5b7bf3e05c0ee92f00a2e1` | Nov 29 10:01:09 2026 GMT | released after 2026-12-01 |
