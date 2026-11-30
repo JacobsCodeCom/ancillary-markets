@@ -1,0 +1,11 @@
+[
+ {
+  "file": "forecasts/2026-12-01/a1.csv",
+  "sha256": "33648928494f051d1a40414e26406dceece4928dfe3e57e7b085515f24d89510",
+  "tsa": "https://freetsa.org/tsr",
+  "tsa_time": "Nov 30 23:01:21 2026 GMT",
+  "tsr": "forecasts/2026-12-01/a1.csv.tsr",
+  "verified": true,
+  "verify": "Verification: OK"
+ }
+]
