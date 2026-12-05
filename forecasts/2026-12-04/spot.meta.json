@@ -1,0 +1,33 @@
+{
+ "issue": "spot",
+ "issue_date": "2026-12-04",
+ "issued_at_local": "2026-12-04T11:00:58.677473+01:00",
+ "wall_clock_local": "2026-12-04T11:00:58+01:00",
+ "gates": "day-ahead 12:00",
+ "series": [
+  "power_price_SE1",
+  "power_price_SE2",
+  "power_price_SE3",
+  "power_price_SE4",
+  "mfrr_up",
+  "mfrr_down"
+ ],
+ "model_version": "v0.10",
+ "track": "compass",
+ "track_name": "Compass",
+ "version": "v0.10",
+ "code_commit": "f36f003",
+ "data_freshness_utc": {
+  "power_price_SE3": "2026-12-04 22:00:00",
+  "fcr_n_a1": "2026-12-05 22:00:00",
+  "fcr_n_a2": "2026-12-04 22:00:00",
+  "mfrr_cm_up": "2026-12-05 22:00:00",
+  "mfrr_up": "2026-12-04 09:00:00",
+  "up_reg_price_SE3": "2026-12-04 08:00:00",
+  "consumption_mwh_SE3": "2026-12-03 21:00:00",
+  "fcst_temperature_2m_previous_day1_SE3": "2026-12-05 22:00:00"
+ },
+ "sha256": "f59eb13cf0b4e1f4985bd60a6362aed5b78148166ace6625931fa4953d258e2a",
+ "backfill": false,
+ "rules": "hours flagged published_at_issue were public at issue time and are not scored; naive = same hour on the most recent known day; P10/P90 = forecast + empirical residual quantiles"
+}
