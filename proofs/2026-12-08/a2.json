@@ -1,0 +1,11 @@
+[
+ {
+  "file": "forecasts/2026-12-08/a2.csv",
+  "sha256": "4deb325f078140bbec5a8f45b7e061e1a32d3c59c82fca7451b91d6ae654d886",
+  "tsa": "https://freetsa.org/tsr",
+  "tsa_time": null,
+  "tsr": "forecasts/2026-12-08/a2.csv.tsr",
+  "verified": false,
+  "verify": "openssl ts -verify -data /Users/jacobekedahl/Projects/.worktrees/intire-sunstreet-energy/s1/forecasts/2026-12-08/a2.csv -in /Users/jacobekedahl/Projects/.worktrees/intire-sunstreet-energy/s1/forecasts/2026-12-08/a2.csv.tsr -CAfile /Users/jacobekedahl/Projects/.worktrees/intire-sunstreet-energy/s1/deploy/tsa/freetsa_cacert.pem: Using configuration from /opt/homebrew/etc/openssl@3/openssl.cnf\nC060AFFC01000000:error:1780006B:time stamp routines:ts_check_status_info:no time stamp token:crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
+ }
+]
