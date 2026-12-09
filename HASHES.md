@@ -544,5 +544,7 @@
 | 2026-12-08 11:01 | spot | Echo v0.1 | 12:00 day-ahead | `ae1d5ab232a0d3df44a69657fdf11f8fbe6b445fa739e01b70ac9329d1ac4866` | None | released after 2026-12-10 |
 | 2026-12-08 11:01 | spot | Compass v0.10 | 12:00 day-ahead | `4cb596ecaae15e2b1dd41959e18ef3bd797addfdfc01639ee15480e1f8848fe9` | None | released after 2026-12-10 |
 | 2026-12-09 00:01 | a1 | Compass v0.10 | 00:30 FCR auction 1, 07:30 mFRR capacity | `3f0f8db3e779e6a94097fc108b1f598f94cfc188e74b4a0e53f0deddd62fe4db` | no TSA record | released after 2026-12-11 |
+| 2026-12-09 17:00 | a2 | Compass v0.10 | 18:00 FCR auction 2 | `d4d1300e8e0f6038139c2e0beefcbfd29f3f5d2503a0ca5f0477ebde0a7d1602` | no TSA record | released after 2026-12-11 |
+| 2026-12-09 17:09 | battery | Battery brief v0.3 |  | `7304e7dde9801d74906fd4e2c593d7b09934ec8be3379900d9b5b02477392cb9` | no TSA record | released |
 | 2026-12-09 11:01 | spot | Echo v0.1 | 12:00 day-ahead | `c1c5d8eec198d4e2b33c6552417d9c8e4889bdc4a6d28a0c37ea4fcc6397f904` | no TSA record | released after 2026-12-11 |
 | 2026-12-09 11:01 | spot | Compass v0.10 | 12:00 day-ahead | `03339fc96dc3cb5e54c9911169b775bc02b3157a78da26fb4ba5ce77df7f15c4` | no TSA record | released after 2026-12-11 |
