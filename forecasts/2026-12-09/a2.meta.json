@@ -1,0 +1,30 @@
+{
+ "issue": "a2",
+ "issue_date": "2026-12-09",
+ "issued_at_local": "2026-12-09T17:00:45.418616+01:00",
+ "wall_clock_local": "2026-12-09T17:00:45+01:00",
+ "gates": "FCR auction 2 18:00",
+ "series": [
+  "fcr_n_a2",
+  "fcr_d_up_a2",
+  "fcr_d_down_a2"
+ ],
+ "model_version": "v0.10",
+ "track": "compass",
+ "track_name": "Compass",
+ "version": "v0.10",
+ "code_commit": "a91c26e",
+ "data_freshness_utc": {
+  "power_price_SE3": "2026-12-10 22:00:00",
+  "fcr_n_a1": "2026-12-10 22:00:00",
+  "fcr_n_a2": "2026-12-09 22:00:00",
+  "mfrr_cm_up": "2026-12-10 22:00:00",
+  "mfrr_up": "2026-12-09 14:00:00",
+  "up_reg_price_SE3": "2026-12-09 14:00:00",
+  "consumption_mwh_SE3": "2026-12-08 21:00:00",
+  "fcst_temperature_2m_previous_day1_SE3": "2026-12-10 22:00:00"
+ },
+ "sha256": "d4d1300e8e0f6038139c2e0beefcbfd29f3f5d2503a0ca5f0477ebde0a7d1602",
+ "backfill": false,
+ "rules": "hours flagged published_at_issue were public at issue time and are not scored; naive = same hour on the most recent known day; P10/P90 = forecast + empirical residual quantiles"
+}
