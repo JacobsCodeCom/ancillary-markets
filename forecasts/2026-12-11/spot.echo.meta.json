@@ -1,0 +1,21 @@
+{
+ "track": "echo",
+ "track_name": "Echo",
+ "version": "v0.1",
+ "issue": "spot",
+ "issue_date": "2026-12-11",
+ "issued_at_local": "2026-12-11T11:00:59.705210+01:00",
+ "wall_clock_local": "2026-12-11T11:01:00+01:00",
+ "gates": "day-ahead 12:00",
+ "series": [
+  "power_price_SE1",
+  "power_price_SE2",
+  "power_price_SE3",
+  "power_price_SE4"
+ ],
+ "code_commit": "14a762e",
+ "sha256": "a189860ea32b0777fdab0afcee2a77302810ab4d05ca44207bc8c8d9ff40de77",
+ "backfill": false,
+ "late": false,
+ "rules": "shadow track: computed after the main issue from the same information set, never published on the page before the day clears; target hours are the delivery day (the day after the issue date); P10/P90 where the track produces them"
+}
