@@ -1,0 +1,11 @@
+[
+ {
+  "file": "forecasts/2026-12-25/battery.csv",
+  "sha256": "a34d7d6dc8f3baa44a52405bed26d2742c9f518312c313d94e4fd4da247f3d43",
+  "tsa": "https://freetsa.org/tsr",
+  "tsa_time": "Dec 25 16:10:08.938 2026 GMT",
+  "tsr": "forecasts/2026-12-25/battery.csv.tsr",
+  "verified": true,
+  "verify": "Verification: OK"
+ }
+]
