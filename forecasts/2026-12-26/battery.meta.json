@@ -1,0 +1,118 @@
+{
+ "track": "battery",
+ "track_name": "Battery brief",
+ "version": "v0.3",
+ "issue": "battery",
+ "issue_date": "2026-12-26",
+ "target_date": "2026-12-27",
+ "issued_at_local": "2026-12-26T17:06:36+01:00",
+ "gates": "energy bids for the target day 45 minutes before each quarter; the capacity offer and the day-ahead limit order in this issue are for the day after the target (gates 07:30 and 12:00 on the target day), since both gates for the target day close before its prices are public",
+ "thresholds_eur_mwh": {
+  "SE1": 33.75,
+  "SE2": 36.1,
+  "SE3": 86.82,
+  "SE4": 124.69
+ },
+ "buy_quarters": {
+  "SE1": 96,
+  "SE2": 96,
+  "SE3": 96,
+  "SE4": 96
+ },
+ "next_day": {
+  "target_date": "2026-12-28",
+  "capacity_gate": "2026-12-27T07:30",
+  "day_ahead_gate": "2026-12-27T12:00",
+  "fcr_gate": "2026-12-27T00:30",
+  "thresholds_eur_mwh": {
+   "SE1": 10.69,
+   "SE2": 9.99,
+   "SE3": 20.07,
+   "SE4": 17.81
+  }
+ },
+ "strategy": {
+  "SE1": "fcr_n",
+  "SE2": "fcr_n",
+  "SE3": "mfrr_up",
+  "SE4": "mfrr_up"
+ },
+ "fcr_n": {
+  "E1": {
+   "mw": 0.532,
+   "band_low": 0.532,
+   "band_high": 0.532,
+   "aim": 0.532
+  },
+  "E2": {
+   "mw": 0.746,
+   "band_low": 0.746,
+   "band_high": 1.344,
+   "aim": 1.045
+  },
+  "intraday_spread_eur_mwh": 5.0
+ },
+ "expected": {
+  "SE1": {
+   "net": 215.0,
+   "typical_low": 163.0,
+   "typical_high": 428.0,
+   "recent_mean": 275.0,
+   "days": 29,
+   "capacity": 201.0,
+   "capacity_known": true,
+   "energy": 69.0,
+   "refill": 6.0,
+   "degradation": -61.0
+  },
+  "SE2": {
+   "net": 218.0,
+   "typical_low": 154.0,
+   "typical_high": 441.0,
+   "recent_mean": 279.0,
+   "days": 29,
+   "capacity": 201.0,
+   "capacity_known": true,
+   "energy": 71.0,
+   "refill": 6.0,
+   "degradation": -61.0
+  },
+  "SE3": {
+   "net": 171.0,
+   "typical_low": -74.0,
+   "typical_high": 446.0,
+   "recent_mean": 210.0,
+   "days": 29,
+   "capacity": 15.0,
+   "capacity_known": true,
+   "energy": 644.0,
+   "refill": -346.0,
+   "degradation": -142.0
+  },
+  "SE4": {
+   "net": 248.0,
+   "typical_low": -50.0,
+   "typical_high": 572.0,
+   "recent_mean": 287.0,
+   "days": 29,
+   "capacity": 14.0,
+   "capacity_known": true,
+   "energy": 950.0,
+   "refill": -559.0,
+   "degradation": -158.0
+  }
+ },
+ "margin_eur_mwh": 5.0,
+ "quantile": 0.2,
+ "rule": [
+  "mFRR capacity market: offer the megawatt, up direction, in every hour of the day (gate 07:30 the day before).",
+  "mFRR energy market: in every quarter of a held hour, an energy bid at the price in the issue (gate 45 minutes before the quarter).",
+  "Day-ahead market: a buy order for the quarters in the issue, at the issue's limit price (gate 12:00 the day before); down-regulation refills the store when not holding.",
+  "Take every activation the market clears; never run a deliberate imbalance; keep the store able to deliver two quarters at full power."
+ ],
+ "code_commit": "3d7cdd6",
+ "sha256": "325b3593117b0b655f7cff207fa2dd3ae05244d49882618d8a332e4d3168eea5",
+ "backfill": false,
+ "late": false,
+ "rules": "battery issue: the strategy's actions for the delivery day from the published day-ahead prices; released at once"
+}
