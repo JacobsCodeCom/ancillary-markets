@@ -644,3 +644,5 @@
 | 2026-12-30 11:01 | spot | Echo v0.1 | 12:00 day-ahead | `2eb115eef57b601898bff1b05daf988237b14e6ea62ba134a7e3dd7dfa7174a0` | Dec 30 10:01:19.451 2026 GMT | released after 2027-01-01 |
 | 2026-12-30 11:00 | spot | Compass v0.10 | 12:00 day-ahead | `0181e40e587b28d2dd331354a7f33e4ecf4e417c2d3fe64e352aa8e12c5ebcc1` | Dec 30 10:01:08.344 2026 GMT | released after 2027-01-01 |
 | 2026-12-31 00:00 | a1 | Compass v0.10 | 00:30 FCR auction 1, 07:30 mFRR capacity | `fb3395efc99529389f171d996788b338650741ece718887223b7730df80789d9` | Dec 30 23:01:06.687 2026 GMT | released after 2027-01-02 |
+| 2026-12-31 11:00 | spot | Echo v0.1 | 12:00 day-ahead | `0852f52d77252405df7205100b41cf0a6031b1cb124977ea2548f5ff791daf38` | Dec 31 10:01:00.613 2026 GMT | released after 2027-01-02 |
+| 2026-12-31 11:00 | spot | Compass v0.10 | 12:00 day-ahead | `2fcd847e0572592d37819b910ae7fcb43e44079704312bfa66b47dbcfa099ddf` | Dec 31 10:00:50.082 2026 GMT | released after 2027-01-02 |
